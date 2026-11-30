@@ -24,7 +24,6 @@ const worksData: VideoItem[] = [
   { id: 7, title: 'Manali High Res', type: 'Client Case Studies', duration: '01:45', video: '/videos/Client Case Studies/MANALI HIGH RES (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 8, title: 'Ranthambore Final', type: 'Client Case Studies', duration: '01:45', video: '/videos/Client Case Studies/RANTHAMBORE FINAL   (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 9, title: 'Tadoba March', type: 'Client Case Studies', duration: '01:45', video: '/videos/Client Case Studies/TADOBA 30 MARCH (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
-  { id: 10, title: 'Micro Drama 1', type: 'Micro Drama Series', duration: '03:20', video: '/videos/Micro Drama Series/ANIMATION (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 11, title: 'Hadaza Reel', type: 'Social Media Vertical Content', duration: '00:15', video: '/videos/Social Media Vertical Content/HADAZA REEL FY.mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 12, title: 'Realistic Vertical', type: 'Social Media Vertical Content', duration: '00:30', video: '/videos/Social Media Vertical Content/REALSTIC .mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 13, title: 'Campus Shoes', type: 'VFX Content', duration: '01:12', video: '/videos/VFX Content/CAMPUS SHOES HD.mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
@@ -36,7 +35,6 @@ const worksData: VideoItem[] = [
 const categories = [
   { name: 'Showreel / Brand Films', match: 'Showreel / Brand Films' },
   { name: 'Client Case Studies', match: 'Client Case Studies' },
-  { name: 'Micro Drama Series', match: 'Micro Drama Series' },
   { name: 'Social Media Vertical Content', match: 'Social Media Vertical Content' },
   { name: 'VFX Content', match: 'VFX Content' },
   { name: 'YouTube Video', match: 'YouTube Video' },
@@ -52,7 +50,7 @@ function VideoCard({ p, index, onPlayFullscreen }: { p: VideoItem; index: number
     setIsHovered(true);
     if (videoRef.current) {
       videoRef.current.currentTime = 0;
-      videoRef.current.play().catch(() => {});
+      videoRef.current.play().catch(() => { });
       timerRef.current = setTimeout(() => {
         if (videoRef.current) {
           videoRef.current.pause();
@@ -79,7 +77,7 @@ function VideoCard({ p, index, onPlayFullscreen }: { p: VideoItem; index: number
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
       className="group relative rounded-[20px] overflow-hidden border border-[var(--site-border)] transition-shadow hover:shadow-xl cursor-pointer flex flex-col"
-      style={{ 
+      style={{
         backgroundColor: 'var(--site-bg)',
         willChange: 'opacity, transform',
         transform: 'translateZ(0)'

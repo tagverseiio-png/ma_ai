@@ -1,7 +1,7 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from '@tanstack/react-router';
-import { ArrowRight, Play, Film, Target, PlayCircle, Activity, Sparkles, Volume2, VolumeX, X } from 'lucide-react';
+import { ArrowRight, Play, Film, Target, Activity, Sparkles, Volume2, VolumeX, X } from 'lucide-react';
 import { SectionEyebrow, fadeInUp } from '@/components/site/SiteChrome';
 import { getCloudinaryVideoUrl } from '@/utils/cloudinary';
 
@@ -17,8 +17,6 @@ const worksData = [
   { id: 7, title: 'Manali High Res', type: 'Client Case Studies', duration: '01:45', video: '/videos/Client Case Studies/MANALI HIGH RES (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 8, title: 'Ranthambore Final', type: 'Client Case Studies', duration: '01:45', video: '/videos/Client Case Studies/RANTHAMBORE FINAL   (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 9, title: 'Tadoba March', type: 'Client Case Studies', duration: '01:45', video: '/videos/Client Case Studies/TADOBA 30 MARCH (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
-  // Micro Drama Series
-  { id: 10, title: 'Micro Drama 1', type: 'Micro Drama Series', duration: '03:20', video: '/videos/Micro Drama Series/ANIMATION (1).mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   // Social Media Vertical Content
   { id: 11, title: 'Hadaza Reel', type: 'Social Media Vertical Content', duration: '00:15', video: '/videos/Social Media Vertical Content/HADAZA REEL FY.mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
   { id: 12, title: 'Realistic Vertical', type: 'Social Media Vertical Content', duration: '00:30', video: '/videos/Social Media Vertical Content/REALSTIC .mp4', desc: 'A showcase of AI-crafted stories, films and experiences.' },
@@ -120,7 +118,6 @@ function HorizontalVideoCard({ p, index, onPlayFullscreen }: { p: typeof worksDa
 const categories = [
   { name: 'SHOWREEL / BRAND FILMS', icon: <Film size={16} />, match: 'Showreel / Brand Films' },
   { name: 'CLIENT CASE STUDIES', icon: <Target size={16} />, match: 'Client Case Studies' },
-  { name: 'MICRO DRAMA SERIES', icon: <PlayCircle size={16} />, match: 'Micro Drama Series' },
   { name: 'SOCIAL MEDIA VERTICAL', icon: <Activity size={16} />, match: 'Social Media Vertical Content' },
   { name: 'YOUTUBE VIDEO', icon: <Play size={16} />, match: 'YouTube Video' },
   { name: 'VFX CONTENT', icon: <Sparkles size={16} />, match: 'VFX Content' },
